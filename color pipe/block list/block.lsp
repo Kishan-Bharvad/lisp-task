@@ -21,7 +21,7 @@
   (command "_.INSERT" "AEONL_DETECTOR" insPt 1 1 0)  ;; Scale X=1, Scale Y=1, Rotation=0
   ;; (if (and blkName insPt)
      (princ)
-    ;; (princ "\nBlock insertion failed.")
+    ;; (princ "\nBlock insertion failed.") 
 )
 
 
